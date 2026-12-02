@@ -20,8 +20,8 @@ class DatabaseSeeder extends Seeder
     {
         // 1 admin, 5 operator, 20 user
         User::factory()->create([
-            'name' => 'Admin',
-            'email' => 'admin@example.com',
+            'name' => 'rayan',
+            'email' => 'rayan@rayun.com',
             'role' => 'admin',
         ]);
 

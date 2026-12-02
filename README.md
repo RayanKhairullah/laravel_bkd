@@ -9,3 +9,10 @@
 - 1 admin, 5 operator, 20 user (email unik, password bycrpt)
 ## Seeder absensi 1 bulan
 - status acak H/I/TK untuk setiap user (tanpa duplikat(user+tanggal), leati sabtu dan minggu)
+
+### 3. View Blade
+## Create Layout
+-  Layout utama layouts/app.blade.php
+-  @yeild untuk konten utama, @inculde untuk navbar, @stack,  @push untuk script tambahan
+## View Daftar user (tabel)
+- tampilkan nama & role, bagde merah (admin), biru (operator), abu-abu (user) dengan directive Blade
