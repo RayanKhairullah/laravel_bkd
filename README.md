@@ -13,3 +13,4 @@
 - status acak H/I/TK untuk setiap user (tanpa duplikat(user+tanggal), leati sabtu dan minggu)
 
 ![Bukti Seeder ](public/images/seeder.png)
+![Bukti Seeder ](public/images/index.png)
