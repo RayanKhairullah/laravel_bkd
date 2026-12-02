@@ -14,11 +14,21 @@
 
 ![Bukti Seeder ](public/images/seeder.png)
 
-### 3. View Blade
-## Create Layout
--  Layout utama layouts/app.blade.php
--  @yeild untuk konten utama, @inculde untuk navbar, @stack,  @push untuk script tambahan
-## View Daftar user (tabel)
-- tampilkan nama & role, bagde merah (admin), biru (operator), abu-abu (user) dengan directive Blade
+### 3. SQL1
+-  in tabel users(id, name, role), absensi (id, user_id, tanggal, status)
+## get all users with role operator
+![Bukti SQL  ](public/images/sql1.png)
 
-![Bukti Index  ](public/images/index.png)
+## hitung total kehadiran (status H) untuk setiap user
+![Bukti SQL  ](public/images/sql2.png)
+
+## show user yang tidak pernah memiliki absensi hadir
+![Bukti SQL  ](public/images/sql3.png)
+(0 rows karena di seeder, setiap user mendapat ~23 hari absensi acak (H/I/TK), sehingga semua user kebetulan minimal punya 1 status 'H'.)
+
+
+### 3. SQL2
+-  rekap absensi per user
+## query sql native dengan kolom jumlah hadir(H), izin (I), dan tanpa ketergan (TK)
+
+![Bukti SQL  ](public/images/sql4.png)
